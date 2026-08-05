@@ -94,18 +94,3 @@ The line-following code:
 5. Upload the relevant Arduino sketches using the Arduino IDE.
 6. Tune the PID constants (`Kp`, `Ki`, and `Kd`) according to the robot’s speed, track, and sensor placement.
 7. Test the robot on a line-following track before using it in a greenhouse environment.
-
-## Future Improvements
-
-* Obstacle-avoidance system
-* Mobile app and website for remote crop monitoring
-* AI-based recommendations for improving crop yield
-* Data logging and analytics dashboard
-* Automatic charging station
-* Autonomous parking system
-* Solar or other sustainable energy integration
-* Improved sensor accuracy and wireless communication
-
-## Disclaimer
-
-FAR is an educational prototype developed for robotics and agricultural-automation learning. It is intended to demonstrate how robotics, sensors, and feedback-control systems can be used to support greenhouse farming.
